@@ -5,6 +5,10 @@ This project adheres to [Semantic Versioning](http://semver.org/).
 
 ## [Unreleased]
 
+## [1.7.1] - 2026-12-03
+### Changed
+- Bump rubocop minimum to 1.93, which also drops the `mcp` transitive dependency [[#84](https://github.com/ManageIQ/manageiq-style/pull/84)]
+
 ## [1.7.0] - 2026-05-20
 ### Changed
 - Bump rubocop to minimum 1.88.2 for numerous CVEs in transitive dependency [[#82](https://github.com/ManageIQ/manageiq-style/pull/82)]
@@ -94,7 +98,8 @@ This project adheres to [Semantic Versioning](http://semver.org/).
 ## [1.0.1] - 2020-06-19
 ## [1.0.0] - 2020-05-19
 
-[Unreleased]: https://github.com/ManageIQ/manageiq-style/compare/v1.7.0...HEAD
+[Unreleased]: https://github.com/ManageIQ/manageiq-style/compare/v1.7.1...HEAD
+[1.7.1]: https://github.com/ManageIQ/manageiq-style/compare/v1.7.0...v1.7.1
 [1.7.0]: https://github.com/ManageIQ/manageiq-style/compare/v1.6.1...v1.7.0
 [1.6.1]: https://github.com/ManageIQ/manageiq-style/compare/v1.6.0...v1.6.1
 [1.6.0]: https://github.com/ManageIQ/manageiq-style/compare/v1.5.10...v1.6.0
